@@ -1,0 +1,20 @@
+
+{
+  "name": "dark-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DARK ACADEMY - Assistant scolaire intelligent pour la classe de Première A",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0"
+  }
+}
