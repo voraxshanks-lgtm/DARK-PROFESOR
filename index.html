@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090711">
+    <meta name="description" content="DARK ACADEMY - Discipline, intelligence et excellence scolaire.">
+
+    <title>DARK ACADEMY</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR / NAVIGATION -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+
+                <div>
+                    <h2>DARK ACADEMY</h2>
+                    <span>DISCIPLINE OVER EXCUSES</span>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-avatar">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <div>
+                    <h3>ÉLÈVE</h3>
+                    <p>Première A</p>
+                </div>
+            </div>
+
+            <nav class="navigation">
+
+                <p class="nav-label">MENU PRINCIPAL</p>
+
+                <button class="nav-link active" data-page="home">
+                    <i class="fas fa-house"></i>
+                    <span>Accueil</span>
+                </button>
+
+                <button class="nav-link" data-page="ai">
+                    <i class="fas fa-brain"></i>
+                    <span>DARK AI</span>
+                </button>
+
+                <button class="nav-link" data-page="discipline">
+                    <i class="fas fa-crosshairs"></i>
+                    <span>Discipline</span>
+                </button>
+
+                <button class="nav-link" data-page="motivation">
+                    <i class="fas fa-fire"></i>
+                    <span>Motivation</span>
+                </button>
+
+                <button class="nav-link" data-page="progress">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Progression</span>
+                </button>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <span>VERSION 1.0</span>
+                <p>YOUR FUTURE IS BUILT.</p>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTENU PRINCIPAL -->
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="topbar-title">
+                    <h2 id="pageTitle">Tableau de bord</h2>
+                    <p>Bienvenue dans DARK ACADEMY.</p>
+                </div>
+
+                <div class="topbar-status">
+                    <span class="status-dot"></span>
+                    SYSTÈME ACTIF
+                </div>
+
+            </header>
+
+
+            <!-- PAGE ACCUEIL -->
+
+            <section class="page active" id="home">
+
+                <div class="hero-card">
+
+                    <div class="hero-content">
+                        <span class="hero-tag">DARK ACADEMY / PREMIÈRE A</span>
+
+                        <h1>TON AVENIR SE CONSTRUIT.<br>
+                            <span>PAS BESOIN DE SOUHAITS.</span>
+                        </h1>
+
+                        <p>
+                            La discipline précède la réussite.
+                            Chaque journée compte.
+                        </p>
+
+                        <button class="primary-btn" data-go="ai">
+                            <i class="fas fa-brain"></i>
+                            COMMENCER AVEC DARK AI
+                        </button>
+                    </div>
+
+                    <div class="hero-decoration">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="section-heading">
+                    <div>
+                        <h2>ESPACE ACADÉMIQUE</h2>
+                        <p>Quatre matières. Un seul objectif : progresser.</p>
+                    </div>
+                </div>
+
+
+                <div class="subjects-grid">
+
+                    <article class="subject-card french">
+                        <i class="fas fa-book-open"></i>
+                        <h3>FRANÇAIS</h3>
+                        <p>Rédaction, dissertation, vocabulaire et méthodologie.</p>
+                        <button data-subject="Français" data-go="ai">
+                            ACCÉDER <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <article class="subject-card philosophy">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>PHILOSOPHIE</h3>
+                        <p>Notions, auteurs, argumentation et dissertation.</p>
+                        <button data-subject="Philosophie" data-go="ai">
+                            ACCÉDER <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <article class="subject-card english">
+                        <i class="fas fa-language"></i>
+                        <h3>ANGLAIS</h3>
+                        <p>Grammar, vocabulary, comprehension and writing.</p>
+                        <button data-subject="Anglais" data-go="ai">
+                            ACCÉDER <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <article class="subject-card spanish">
+                        <i class="fas fa-globe"></i>
+                        <h3>ESPAGNOL</h3>
+                        <p>Grammaire, conjugaison et expression.</p>
+                        <button data-subject="Espagnol" data-go="ai">
+                            ACCÉDER <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                </div>
+
+
+                <div class="warning-card">
+                    <i class="fas fa-triangle-exclamation"></i>
+
+                    <div>
+                        <h3>RAPPEL DE DISCIPLINE</h3>
+                        <p>
+                            Tu veux des résultats exceptionnels avec des efforts
+                            médiocres ? Réveille-toi. Ton travail quotidien
+                            déterminera tes progrès.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- PAGE DARK AI -->
+
+            <section class="page" id="ai">
+
+                <div class="ai-header">
+                    <div class="ai-avatar">
+                        <i class="fas fa-brain"></i>
+                    </div>
+
+                    <div>
+                        <h2>DARK AI</h2>
+                        <p>Assistant académique intelligent</p>
+                        <span class="ai-online">
+                            <span class="status-dot"></span>
+                            PRÊT À TRAVAILLER
+                        </span>
+                    </div>
+                </div>
+
+                <div class="ai-introduction" id="aiIntroduction">
+                    <h2>QUE VEUX-TU APPRENDRE ?</h2>
+
+                    <p>
+                        Pose une question, demande une explication,
+                        un exercice ou une correction.
+                        Je déterminerai la matière automatiquement.
+                    </p>
+
+                    <div class="quick-prompts">
+                        <button data-prompt="Explique-moi la dissertation philosophique.">
+                            Dissertation philosophique
+                        </button>
+
+                        <button data-prompt="Aide-moi à améliorer mon vocabulaire français.">
+                            Améliorer mon vocabulaire
+                        </button>
+
+                        <button data-prompt="Propose-moi un exercice de grammaire anglaise.">
+                            Exercice d'anglais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message ai-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-brain"></i>
+                        </div>
+
+                        <div class="message-content">
+                            <strong>DARK AI</strong>
+                            <p>
+                                Je suis DARK AI. Je suis là pour t'aider à
+                                comprendre, apprendre et progresser.
+                                Quelle est ta première question ?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+
+                    <div class="subject-selector">
+                        <label for="subjectSelect">MATIÈRE</label>
+
+                        <select id="subjectSelect">
+                            <option value="auto">Détection automatique</option>
+                            <option value="Français">Français</option>
+                            <option value="Philosophie">Philosophie</option>
+                            <option value="Anglais">Anglais</option>
+                            <option value="Espagnol">Espagnol</option>
+                        </select>
+                    </div>
+
+                    <div class="chat-input-row">
+                        <textarea
+                            id="userMessage"
+                            placeholder="Écris ta question ici..."
+                            rows="1"
+                        ></textarea>
+
+                        <button id="sendMessage" aria-label="Envoyer">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+
+                    <p class="input-notice">
+                        DARK AI peut commettre des erreurs.
+                        Vérifie les informations importantes avec tes cours.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAGE DISCIPLINE -->
+
+            <section class="page" id="discipline">
+
+                <div class="page-heading">
+                    <h1>DISCIPLINE</h1>
+                    <p>Organise ton temps. Respecte tes engagements.</p>
+                </div>
+
+                <div class="discipline-grid">
+
+                    <div class="dashboard-card">
+                        <i class="fas fa-clock"></i>
+                        <h2>CHRONOMÈTRE</h2>
+                        <p>Concentre-toi sur une seule tâche.</p>
+
+                        <div class="timer-display" id="timerDisplay">
+                            25:00
+                        </div>
+
+                        <div class="timer-controls">
+                            <button id="startTimer">DÉMARRER</button>
+                            <button id="resetTimer">RÉINITIALISER</button>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <i class="fas fa-list-check"></i>
+                        <h2>OBJECTIFS DU JOUR</h2>
+                        <p>Inscris les tâches que tu dois accomplir.</p>
+
+                        <form id="goalForm">
+                            <input
+                                type="text"
+                                id="goalInput"
+                                placeholder="Ajouter un objectif..."
+                                maxlength="100"
+                            >
+                            <button type="submit">AJOUTER</button>
+                        </form>
+
+                        <ul id="goalList" class="goal-list"></ul>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAGE MOTIVATION -->
+
+            <section class="page" id="motivation">
+
+                <div class="page-heading">
+                    <h1>MOTIVATION</h1>
+                    <p>La motivation commence par une décision.</p>
+                </div>
+
+                <div class="motivation-card">
+                    <i class="fas fa-fire"></i>
+
+                    <h2 id="motivationText">
+                        Tu as déjà perdu assez de temps.
+                        Tu comptes vraiment offrir le reste de ton année
+                        à la distraction ?
+                    </h2>
+
+                    <button id="newMotivation">
+                        NOUVEAU RAPPEL
+                    </button>
+                </div>
+
+            </section>
+
+
+            <!-- PAGE PROGRESSION -->
+
+            <section class="page" id="progress">
+
+                <div class="page-heading">
+                    <h1>PROGRESSION</h1>
+                    <p>Observe tes résultats et mesure tes efforts.</p>
+                </div>
+
+                <div class="dashboard-card grades-card">
+
+                    <h2>MES NOTES</h2>
+                    <p>Enregistre tes résultats scolaires.</p>
+
+                    <form id="gradeForm">
+
+                        <select id="gradeSubject" required>
+                            <option value="">Choisir une matière</option>
+                            <option>Français</option>
+                            <option>Philosophie</option>
+                            <option>Anglais</option>
+                            <option>Espagnol</option>
+                        </select>
+
+                        <input
+                            type="number"
+                            id="gradeValue"
+                            placeholder="Note /20"
+                            min="0"
+                            max="20"
+                            step="0.25"
+                            required
+                        >
+
+                        <button type="submit">ENREGISTRER</button>
+
+                    </form>
+
+                    <div class="grade-summary">
+                        <span>MOYENNE GÉNÉRALE</span>
+                        <strong id="generalAverage">-- / 20</strong>
+                    </div>
+
+                    <div id="gradeList" class="grade-list"></div>
+
+                </div>
+
+            </section>
+
+
+            <footer class="main-footer">
+                <p>DARK ACADEMY © 2026 — DISCIPLINE OVER EXCUSES.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+      </html>
+  
